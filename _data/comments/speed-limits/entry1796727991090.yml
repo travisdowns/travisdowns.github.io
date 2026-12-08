@@ -1,0 +1,16 @@
+_id: bb9528cf-f0ae-4851-b346-e3e53b09c885
+_parent: https://travisdowns.github.io/blog/2019/06/11/speed-limits.html
+name: Lola
+email: f969274aca3f40e68644c4fc0832b7a6
+message: >-
+  The distinction between an upper bound and a speed that real code will
+  necessarily achieve is especially useful. It keeps the bottleneck calculations
+  from turning into unrealistic performance promises. I also appreciate the
+  warning about steady state and small hotspots: those limits make it much
+  clearer when this method is appropriate and when a broader measurement
+  approach is needed.
+
+
+  [Piso de Juego](https://playcityguia.city/)
+replying_to_uid: ""
+date: 1796727991
